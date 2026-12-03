@@ -113,7 +113,7 @@ jobs:
 
       - name: Build and push image
         id: build
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           # Build context is the repository root so the Containerfile's
           # COPY paths can reach both core/controllers/go.mod (the shared

@@ -109,7 +109,7 @@ jobs:
       #      (not `push`) so the smoke gate runs against the exact bytes that
       #      would be pushed; the push happens only after the gate is green.
       - name: Build image (load, no-cache)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: products/agenity/Containerfile

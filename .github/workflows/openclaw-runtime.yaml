@@ -50,7 +50,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build image (load for smoke test)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: platform/openclaw/runtime
           file: platform/openclaw/runtime/Dockerfile
@@ -105,7 +105,7 @@ jobs:
 
       - name: Push image (SHA-pinned tag only)
         id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: platform/openclaw/runtime
           file: platform/openclaw/runtime/Dockerfile

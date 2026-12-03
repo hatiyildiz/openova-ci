@@ -77,7 +77,7 @@ jobs:
 
       - name: Build + push sandbox-bridge image
         id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: ${{ env.BRIDGE_CTX }}
           file: ${{ env.BRIDGE_CTX }}/Dockerfile
