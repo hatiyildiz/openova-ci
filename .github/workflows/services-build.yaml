@@ -31,7 +31,7 @@ jobs:
         service: [auth, catalog, gateway, tenant, domain, billing, provisioning, notification, model-meter, alert-relay]
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set short SHA
         id: vars
@@ -91,7 +91,7 @@ jobs:
       IMAGE: ghcr.io/openova-io/openova/services-alert-relay
       VALUES: platform/mimir/chart/values.yaml
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
 
@@ -185,7 +185,7 @@ jobs:
       pull-requests: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # ──────────────────────────────────────────────────────────────
       # Helper: bump the Chart.yaml patch version atomically with the

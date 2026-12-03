@@ -105,7 +105,7 @@ jobs:
       SELF_IMAGE: ghcr.io/openova-io/openova/conformance:local
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # The changed paths are listed the way policy-chart-tests.yaml lists them: the base commit
       # is fetched and its tree compared with HEAD, here with --no-renames so that a file moved

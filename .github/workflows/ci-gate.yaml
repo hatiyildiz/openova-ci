@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Self-test of the gate (every rule can fail)
         run: python3 scripts/ci-gate.py --self-test
       - name: Every other check run of the commit finishes, and none fails

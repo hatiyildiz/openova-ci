@@ -46,7 +46,7 @@ jobs:
     name: script refuses on cutoverComplete=true, exits clean on cutoverComplete=false
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Full history — the self-test reads the REAL pre-#5759 script blob
           # via `git show origin/main:scripts/sovereign-daytwo-bootstrap.sh`.

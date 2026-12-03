@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-24.04  # Playwright has no chromium build for ubuntu-26.04 (ubuntu-latest since 2026-11)
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: No dead admin-by-default grant theater
         run: bash scripts/check-no-dead-grant-theater.sh
 
@@ -44,7 +44,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: The hubble row of the probe holds on the page hubble-ui shows (FND-G07)
         run: python3 scripts/tests/test-sso-probe-hubble-row.py
 

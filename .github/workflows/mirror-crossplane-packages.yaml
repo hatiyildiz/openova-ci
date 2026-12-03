@@ -74,7 +74,7 @@ jobs:
         crossplane-contrib/function-patch-and-transform v0.11.2 sha256:4a36131ebf3b4203f9e79ad1810f198c5feb52a2a796cbf0e91f34efe741e27b
     steps:
       # The copy step runs the shared script that writes a version tag once.
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: github.event_name != 'pull_request'
 
       - name: Install skopeo

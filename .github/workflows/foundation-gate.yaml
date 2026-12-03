@@ -225,7 +225,7 @@ jobs:
           msg="The repository variable GATE_NIGHTLY_ENV names no environment, so this run of the schedule dials no Sovereign and writes no record."
           { echo '### NOT MEASURED'; echo; echo "$msg"; } >> "$GITHUB_STEP_SUMMARY"
           echo "::warning title=Nightly record NOT MEASURED::$msg"
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
         with:
           go-version: '1.23'
@@ -255,7 +255,7 @@ jobs:
       # Chromium build: it takes the 24.04 build, as the live job's harness step does.
       PLAYWRIGHT_HOST_PLATFORM_OVERRIDE: ubuntu24.04-x64
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
         with:
           go-version-file: tools/guards/go.mod
@@ -294,7 +294,7 @@ jobs:
     outputs:
       commit: ${{ steps.verify.outputs.commit }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
           persist-credentials: false
@@ -344,7 +344,7 @@ jobs:
       job_image: ${{ steps.images.outputs.job }}
       probe_image: ${{ steps.images.outputs.probe }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Where the cluster work runs
@@ -358,7 +358,7 @@ jobs:
           echo "Execution: $e" >> "$GITHUB_STEP_SUMMARY"
       - name: "Parent execution: check out the commit under test"
         if: steps.mode.outputs.execution == 'parent'
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ needs.candidate.outputs.commit || github.sha }}
           path: candidate
@@ -453,7 +453,7 @@ jobs:
       outcome: ${{ steps.dial.outputs.outcome }}
       peer: ${{ steps.dial.outputs.peer }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Dial ports 6443, 2379 and 12379 of every control-plane address
@@ -490,9 +490,9 @@ jobs:
     outputs:
       result: ${{ steps.run.outputs.not_measured == 'true' && 'NOT-MEASURED' || steps.record.outputs.result || steps.run.outputs.plan_result || 'FAIL' }}
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Check out the commit under test
-        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: ${{ needs.candidate.outputs.commit || github.sha }}
           path: candidate

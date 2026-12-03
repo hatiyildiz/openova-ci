@@ -120,7 +120,7 @@ jobs:
         working-directory: core/marketplace
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node
         uses: actions/setup-node@v7
@@ -247,7 +247,7 @@ jobs:
         working-directory: products/catalyst/bootstrap/ui
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Setup Node
         uses: actions/setup-node@v7

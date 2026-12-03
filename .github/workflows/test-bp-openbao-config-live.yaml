@@ -39,7 +39,7 @@ jobs:
       OPENBAO_VERSION: "2.7.2"
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Get the bao binary from the image the chart runs (retried; release tarball fallback)
         timeout-minutes: 6

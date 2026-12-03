@@ -41,7 +41,7 @@ jobs:
     name: mothership raw-kustomize build must succeed
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       - name: Install kustomize (pinned release, sha256 checked, no GitHub API)
         run: |
           set -euo pipefail

@@ -63,7 +63,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # SEC-154: the comparison step renders the base of the pull request,
           # the first parent of its merge commit.
