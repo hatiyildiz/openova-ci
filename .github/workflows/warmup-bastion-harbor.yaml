@@ -143,7 +143,7 @@ jobs:
       PREWARM_DEST_TLS_VERIFY: 'true'
     steps:
       - name: Checkout openova (public source — the catalyst + component charts)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: openova-io/openova
           path: openova-src
@@ -154,7 +154,7 @@ jobs:
       # from the ref being warmed: a ref older than the script has neither, and
       # a run by hand for it would warm nothing. Only the image list is the ref's.
       - name: Checkout openova at this workflow's own commit (the copy)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: openova-io/openova
           path: openova-workflow

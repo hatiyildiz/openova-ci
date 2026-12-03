@@ -133,7 +133,7 @@ jobs:
           - core/services/shared
           - core/services/tenant
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # `go-version-file`, not an explicit `go-version:` as most workflows in
       # this repo use, because these eight modules do NOT agree: 1.22 for six
@@ -209,7 +209,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
@@ -251,7 +251,7 @@ jobs:
       # is enough, no separate schema-load step needed.
       PDM_TEST_DSN: postgres://pdm:pdm@localhost:5432/pdm_test?sslmode=disable
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-go@v5
         with:
@@ -326,7 +326,7 @@ jobs:
       # schema ops themselves, so the bare database above is enough.
       OPS_RECORDS_TEST_DSN: postgres://ops:ops@localhost:5432/ops_test?sslmode=disable
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff # v5.6.0
         with:
@@ -371,7 +371,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-node@v7
         with:
@@ -442,7 +442,7 @@ jobs:
     timeout-minutes: 10
     steps:
       # Full history: the guard compares the list with the merge base.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
       - name: Install PyYAML

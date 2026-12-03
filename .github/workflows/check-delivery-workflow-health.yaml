@@ -63,7 +63,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: test-delivery-workflow-health.sh
         run: bash scripts/tests/test-delivery-workflow-health.sh
 
@@ -80,6 +80,6 @@ jobs:
       GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: check-delivery-workflow-health.sh
         run: bash scripts/check-delivery-workflow-health.sh

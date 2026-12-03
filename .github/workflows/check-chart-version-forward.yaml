@@ -70,7 +70,7 @@ jobs:
     name: guard rejects the real #5743 incident, accepts a correct bump, converges under a real race
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Full history — the self-test extracts the ACTUAL Chart.yaml blob
           # content from the real 215d6e4bf / a23de78d9 / b76f3ca7b commits

@@ -54,7 +54,7 @@ jobs:
     timeout-minutes: 80
     steps:
       # Full history: the merge base with origin/main must be reachable.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0
 

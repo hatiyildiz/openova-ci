@@ -77,7 +77,7 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event_name != 'schedule'
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Install yq + helm
         run: |
           set -e
@@ -116,7 +116,7 @@ jobs:
       contents: read
       packages: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # On a pull request the check compares with the commit the pull request
           # merges into: the first parent of the merge commit checked out here.

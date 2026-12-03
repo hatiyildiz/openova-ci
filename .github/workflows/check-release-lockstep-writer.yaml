@@ -64,7 +64,7 @@ jobs:
     name: run the release writer and assert all five sites converge
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # The harness runs the repo's own bootstrap-kit Go lockstep guards against
       # the tree the writer pushed — they are the guards that actually redden, so

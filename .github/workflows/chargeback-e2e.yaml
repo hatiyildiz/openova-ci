@@ -53,7 +53,7 @@ jobs:
       CB_HEADER: X-Forwarded-Email
       CB_PG: postgres://chargeback:chargeback@127.0.0.1:15432/chargeback?sslmode=disable
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-node@v7
         with:
