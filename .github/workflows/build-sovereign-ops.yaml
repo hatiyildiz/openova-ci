@@ -76,7 +76,7 @@ jobs:
 
       - name: Build the image, and push it on main
         id: build
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           file: core/cmd/sovereign-ops/Containerfile

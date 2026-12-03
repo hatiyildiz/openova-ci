@@ -99,7 +99,7 @@ jobs:
           echo "Will tag controller image: ${IMAGE}:${short_sha}"
 
       - name: Build image (load for smoke test)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: ${{ env.CTX }}
           file: ${{ env.CTX }}/Dockerfile
@@ -147,7 +147,7 @@ jobs:
 
       - name: Push image (SHA-pinned + latest)
         id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: ${{ env.CTX }}
           file: ${{ env.CTX }}/Dockerfile

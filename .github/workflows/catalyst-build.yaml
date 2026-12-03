@@ -168,7 +168,7 @@ jobs:
           echo "G110-followup gate: catalyst-ui unit tests pass (KNOWN_RED entries excepted)."
 
       - name: Build UI image (test)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           # Build context is the repo root so the Vite prebuild script can
           # walk platform/, products/, clusters/_template/bootstrap-kit/ to
@@ -270,7 +270,7 @@ jobs:
 
       - name: Push UI image
         id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           # Build context is the repo root so the Vite prebuild script can
           # walk platform/, products/, clusters/_template/bootstrap-kit/ to
@@ -335,7 +335,7 @@ jobs:
       # fails with `stage tofu module: open /infra/hetzner: no such file or
       # directory`.
       - name: Build API image (test)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: openova-src
           file: openova-src/products/catalyst/bootstrap/api/Containerfile
@@ -520,7 +520,7 @@ jobs:
 
       - name: Push API image
         id: push
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: openova-src
           file: openova-src/products/catalyst/bootstrap/api/Containerfile

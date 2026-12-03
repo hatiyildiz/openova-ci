@@ -192,7 +192,7 @@ jobs:
       # Build to the LOCAL daemon first (load, no push) so the smoke gate
       # below inspects the exact bytes that would be pushed (#4118 lesson).
       - name: Build image (load)
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: products/chargeback/docrender
           file: products/chargeback/docrender/Containerfile
