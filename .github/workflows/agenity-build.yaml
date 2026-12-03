@@ -92,7 +92,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@v4
 
       # ── Build the image to the LOCAL daemon first (load, no push) ──────────
       # #4118: a Docker-layer-cache MISS can silently ship a stale layer (an
