@@ -120,7 +120,7 @@ jobs:
           password: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@v4
 
       # Build to the LOCAL daemon first (load, no push) so the smoke gate
       # below inspects the exact bytes that would be pushed (#4118 lesson).
